@@ -1,0 +1,24 @@
+{
+    "project": "MAISE-DF",
+    "dataset_id": "zefang-liu/phishing-email-dataset",
+    "dataset_revision": "34085a032c123ca237f314a01a67909cdea35e34",
+    "random_seed": 42,
+    "original_records": 18650,
+    "records_after_missing_and_empty_removal": 18631,
+    "exact_duplicates_removed": 1117,
+    "final_unique_records": 17514,
+    "training_records": 12259,
+    "validation_records": 2627,
+    "testing_records": 2628,
+    "label_mapping": {
+        "Safe Email": 0,
+        "Phishing Email": 1
+    },
+    "split_ratio": {
+        "training": 0.7,
+        "validation": 0.15,
+        "testing": 0.15
+    },
+    "split_method": "Stratified random split",
+    "timestamp_utc": "2026-12-11T13:02:53.248376+00:00"
+}
