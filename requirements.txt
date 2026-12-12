@@ -1,0 +1,30 @@
+# MAISE-DF Research Project Dependencies
+
+# Data processing
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+
+# Machine learning
+scikit-learn>=1.3.0
+
+# Explainable AI
+shap>=0.44.0
+
+# Dataset access
+datasets>=2.16.0
+huggingface-hub>=0.20.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Notebook environment
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# Progress monitoring
+tqdm>=4.66.0
+
+# Model and data serialization
+joblib>=1.3.0
