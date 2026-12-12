@@ -1,0 +1,7 @@
+Category,Finding
+Detection Performance,"M1 Logistic Regression achieved 98.36% accuracy, 98.88% phishing recall and 98.26% macro F1."
+Behavioral Analysis,Adding behavioral indicators through equal-weight fusion did not improve the PD-only baseline.
+Verification Proxy,"PD + VA_e achieved the highest accuracy (98.48%), highest macro F1 (98.38%) and fewest total errors (40)."
+Adaptive Risk Scoring,"Adaptive ARSDE achieved 98.40% accuracy and 98.30% macro F1, with mixed results across ranking metrics."
+Explainability,SHAP provided global feature importance and individual email-level explanations for M1.
+Computational Efficiency,"M1 training time was 1.29851 seconds, with a 0.44039 MB combined model and vectorizer artifact."

@@ -1,0 +1,7 @@
+Metric,Best_Model,Score
+Accuracy,M3 - Verification Proxy Fusion,0.984779299847793
+Precision,M4 - Fixed ARSDE,0.9737108190091
+Phishing_Recall,M1 - Logistic Regression,0.9887869520897044
+Macro_F1,M3 - Verification Proxy Fusion,0.9837809815345118
+ROC_AUC,M1 - Logistic Regression,0.9981135193447822
+PR_AUC,M3 - Verification Proxy Fusion,0.9967687859910256

@@ -1,0 +1,2 @@
+Model,Training_Time_Seconds,Prediction_Time_Seconds,Model_Size_MB,Vectorizer_Size_MB,Total_Artifact_Size_MB,TFIDF_Features
+M1 - Logistic Regression,1.2985103130340576,0.0253577232360839,0.07714366912841797,0.36324596405029297,0.44038963317871094,10000

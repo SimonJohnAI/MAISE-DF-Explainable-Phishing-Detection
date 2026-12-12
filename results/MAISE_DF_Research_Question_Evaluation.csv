@@ -1,0 +1,6 @@
+RQ,Research_Question,Evidence,Finding
+RQ1,How accurately can ML identify phishing emails?,"M1 achieved 98.36% accuracy, 98.88% phishing recall and 98.26% macro F1.",Supported by experimental results
+RQ2,Does adding behavioral manipulation indicators improve detection?,"PD + BA achieved 98.29% accuracy and 98.17% macro F1, below the PD-only baseline.",Not supported by this experiment
+RQ3,Does adaptive risk scoring improve threat classification?,"Adaptive ARSDE achieved 98.40% accuracy and 98.30% macro F1. It improved slightly over PD-only in macro F1, but not in phishing recall.",Partially supported
+RQ4,Can XAI explain why messages are classified as dangerous?,SHAP identified global influential features and individual email-level contributions.,Supported at the model-explanation level
+RQ5,What computational cost is involved?,M1 training took 1.29851 seconds; recorded test prediction time was 0.02536 seconds; total saved model and vectorizer size was 0.44039 MB.,Partially supported

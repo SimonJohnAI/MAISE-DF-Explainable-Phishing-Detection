@@ -1,0 +1,8 @@
+Limitation,Description
+Dataset generalization,Evaluation used a stratified random split from one dataset. Cross-dataset and source-held-out generalization were not tested.
+Behavioral indicators,"Behavioral indicators are keyword and pattern-based linguistic proxies, not verified measurements of human psychological states."
+Email verification,"VA_e is a keyword-pattern warning proxy, not actual sender authentication, SPF, DKIM, DMARC or multi-factor authentication."
+Deepfake evaluation,The experiment evaluates email data only. Audio and video deepfake detection were not experimentally evaluated.
+Adaptive calibration,Adaptive weights and thresholds were selected using validation data. A single train-validation-test split does not establish robustness across repeated experiments.
+Human awareness,"The awareness layer was not evaluated through a human-subject study, so learning improvement was not measured."
+Computational evaluation,"Detailed timing and artifact-size measurements were recorded for M1, not for every component of the complete framework."
